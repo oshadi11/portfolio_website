@@ -1,0 +1,47 @@
+:root {
+      --bg-canvas: #111114;
+      --bg-surface: #18181d;
+      --bg-surface-hover: #1e1e25;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(244, 208, 63, 0.35);
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --yellow: #f4d03f;
+      --yellow-soft: rgba(244, 208, 63, 0.12);
+      --sage: #a3c9a8;
+      --sage-soft: rgba(163, 201, 168, 0.12);
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-canvas);
+      background-image: radial-gradient(
+        circle at 88% 6%,
+        rgba(244, 208, 63, 0.07),
+        transparent 34%
+      );
+      color: var(--text-main);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4, h5, .navbar-brand, .display-font {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      letter-spacing: -0.025em;
+    }
+
+    .text-muted-custom {
+      color: var(--text-muted);
+    }
+
+    .accent-yellow {
+      color: var(--yellow);
+    }
+
+    .accent-sage {
+      color: var(--sage);
+    }
