@@ -19,96 +19,342 @@
 </head>
 
 <body>
-      <nav class="navbar navbar-expand-lg sticky-top">
-    <div class="container">
-      <a class="navbar-brand" href="#">oshadi<span class="brand-dot"></span></a>
-      <button
-        class="navbar-toggler border-0 shadow-none"
-        type="button"
-        data-bs-toggle="collapse"
-        data-bs-target="#mainNav"
-        aria-controls="mainNav"
-        aria-expanded="false"
-        aria-label="Toggle navigation"
-      >
-        <span class="navbar-toggler-icon"></span>
-      </button>
-
-      <div class="collapse navbar-collapse" id="mainNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 mt-3 mt-lg-0">
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item mt-2 mt-lg-0">
-            <a class="btn btn-yellow btn-sm px-3 py-2" href="#contact">Get in Touch</a>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
-   <header class="hero-section">
-    <div class="container">
-      <div class="row align-items-center g-4 g-lg-5">
-        <div class="col-lg-7">
-          <div class="status-line">
-            <span class="status-pulse"></span>
-            <span>Open to internships, junior dev &amp; BA roles</span>
-          </div>
-
-          <h1 class="hero-title mb-3">
-            Building clean interfaces &amp; <span class="accent-yellow">practical systems.</span>
-          </h1>
-
-          <p class="text-muted-custom fs-6 mb-4" style="max-width: 560px;">
-            Hi, I’m Oshadi Fonseka—a software engineering &amp; business analysis student
-            focused on responsive front-end development, structured requirements, and clear
-            user flows.
-          </p>
-
-          <div class="d-flex flex-wrap align-items-center gap-2">
-            <a href="#projects" class="btn btn-yellow">View Projects</a>
-            <button type="button" id="copyEmailBtn" class="btn btn-ghost">
-              Copy Email
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">oshadi<span class="brand-dot"></span></a>
+            <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
             </button>
-          </div>
-          <div id="copyFeedback" class="small accent-sage mt-2" style="min-height: 1.25rem;"></div>
-        </div>
 
-        <div class="col-lg-5">
-          <div class="surface-card p-4">
-            <div class="d-flex justify-content-between align-items-center mb-3">
-              <span class="small fw-semibold accent-yellow">Current Focus</span>
-              <span class="small text-muted-custom">2026</span>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3 mt-3 mt-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item mt-2 mt-lg-0">
+                        <a class="btn btn-yellow btn-sm px-3 py-2" href="#contact">Get in Touch</a>
+                    </li>
+                </ul>
             </div>
-
-            <div class="d-flex flex-column gap-3">
-              <div class="pb-3 border-bottom" style="border-color: var(--border-subtle) !important;">
-                <div class="fw-semibold small">Responsive Weather App</div>
-                <div class="text-muted-custom small">
-                  Bootstrap grid layout, custom CSS gradients, and typography polish.
-                </div>
-              </div>
-
-              <div class="pb-3 border-bottom" style="border-color: var(--border-subtle) !important;">
-                <div class="fw-semibold small">Systems &amp; Requirement Specs</div>
-                <div class="text-muted-custom small">
-                  SRS documentation, ER modeling, and user workflow mapping.
-                </div>
-              </div>
-
-              <div>
-                <div class="fw-semibold small">UI Layout &amp; Prototyping</div>
-                <div class="text-muted-custom small">
-                  Component spacing, interactive flows, and clean visual hierarchy in Figma.
-                </div>
-              </div>
-            </div>
-          </div>
         </div>
-      </div>
-    </div>
-  </header>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <div class="col-lg-7">
+
+                    <h1 class="hero-title mb-3">
+                        Turning ideas
+                        into meaningful
+                        <span class="accent-yellow">digital experiences<span>
+                    </h1>
+
+                    <p class="text-muted-custom fs-6 mb-4" style="max-width: 560px;">
+                        Hi, I’m Oshadi Fonseka—a software engineering &amp; business analysis student
+                        focused on responsive front-end development, structured requirements, and clear
+                        user flows.
+                    </p>
+
+                    <div class="d-flex flex-wrap align-items-center gap-2">
+                        <a href="#projects" class="btn btn-yellow">View Projects</a>
+                        <button type="button" id="copyEmailBtn" class="btn btn-ghost">
+                            Copy Email
+                        </button>
+                    </div>
+                    <div id="copyFeedback" class="small accent-sage mt-2" style="min-height: 1.25rem;"></div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="hero-image-wrapper">
+                        <img src="images/oshadi.jpg" alt="Oshadi Fonseka" class="hero-profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="projects">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+                    <div>
+                        <div class="section-label">Selected Work</div>
+                        <h2 class="section-heading">Projects</h2>
+                    </div>
+
+                    <div class="filter-pills" role="group" aria-label="Filter projects by category">
+                        <button type="button" class="filter-btn active" data-filter="all">All</button>
+                        <button type="button" class="filter-btn" data-filter="web">Web</button>
+                        <button type="button" class="filter-btn" data-filter="systems">Systems</button>
+                        <button type="button" class="filter-btn" data-filter="ui">UI &amp; Planning</button>
+                    </div>
+                </div>
+
+                <div class="row g-4" id="projectsGrid">
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="web">
+                        <article class="surface-card project-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="project-index">01</span>
+                                <span class="project-domain">Front-End Web</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-2">Responsive Weather App</h3>
+                            <p class="project-desc mb-3">
+                                Clean weather interface built with Bootstrap grid structure, custom CSS
+                                gradients, and refined text spacing.
+                            </p>
+                            <div class="project-stack">
+                                <div class="mb-3">HTML5 · CSS3 · Bootstrap 5 · JavaScript</div>
+                                <button type="button" class="link-action" data-bs-toggle="modal"
+                                    data-bs-target="#projectModal" data-title="Responsive Weather App"
+                                    data-domain="Front-End Web" data-stack="HTML5, CSS3, Bootstrap 5, JavaScript"
+                                    data-summary="A clean, responsive weather interface focused on readable hierarchy, balanced card spacing, and custom CSS styling."
+                                    data-highlights="Structured layout with Bootstrap responsive columns;Custom CSS radial accents and letter-spacing details;Clear presentation of temperature and daily conditions">
+                                    View details <span aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="systems">
+                        <article class="surface-card project-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="project-index">02</span>
+                                <span class="project-domain">Systems &amp; Architecture</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-2">Smart Bus Route &amp; Tracking Concept</h3>
+                            <p class="project-desc mb-3">
+                                Agile software concept and presentation for live bus tracking and route
+                                planning on public transit networks.
+                            </p>
+                            <div class="project-stack">
+                                <div class="mb-3">Agile Workflow · Route Logic · System Design</div>
+                                <button type="button" class="link-action" data-bs-toggle="modal"
+                                    data-bs-target="#projectModal" data-title="Smart Bus Route & Tracking Concept"
+                                    data-domain="Systems & Architecture"
+                                    data-stack="Agile Workflow, Route Logic, System Design"
+                                    data-summary="An academic software engineering concept exploring real-time route visibility and commuter journey planning."
+                                    data-highlights="Defined core commuter and operator user stories;Outlined live tracking and route optimization flow;Structured sprint milestones and presentation deck">
+                                    View details <span aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="ui">
+                        <article class="surface-card project-card">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="project-index">03</span>
+                                <span class="project-domain">Requirements &amp; UI</span>
+                            </div>
+                            <h3 class="h5 fw-bold mb-2">Bus Booking SRS &amp; Flow Blueprint</h3>
+                            <p class="project-desc mb-3">
+                                Structured Software Requirements Specification covering seat selection rules,
+                                booking states, and data entities.
+                            </p>
+                            <div class="project-stack">
+                                <div class="mb-3">SRS Documentation · ER Diagrams · Logic Flows</div>
+                                <button type="button" class="link-action" data-bs-toggle="modal"
+                                    data-bs-target="#projectModal" data-title="Bus Booking SRS & Flow Blueprint"
+                                    data-domain="Requirements & UI"
+                                    data-stack="SRS Documentation, ER Diagrams, Logic Flows"
+                                    data-summary="A formal requirements blueprint organizing functional rules, entity relationships, and booking decision paths."
+                                    data-highlights="Mapped core entities such as routes, schedules, and bookings;Documented edge cases and conditional booking logic;Aligned UI screens with functional system requirements">
+                                    View details <span aria-hidden="true">→</span>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="container">
+                <div class="surface-card p-4 p-lg-5">
+                    <div class="row g-4 align-items-center">
+                        <div class="col-lg-7">
+                            <div class="section-label">About Me</div>
+                            <h2 class="section-heading mb-3">Methodical from idea to interface</h2>
+                            <p class="text-muted-custom mb-3">
+                                I enjoy turning messy ideas into clear structure. Before building screens, I like
+                                mapping out user flows, data relationships, and functional requirements so the
+                                interface feels intentional and easy to use.
+                            </p>
+                            <p class="text-muted-custom mb-0">
+                                My work sits at the intersection of front-end web development, UI wireframing in
+                                Figma, and business/systems analysis—keeping layouts simple, readable, and
+                                maintainable.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-5">
+                            <div class="p-4 rounded-3"
+                                style="background-color: var(--bg-canvas); border: 1px solid var(--border-subtle);">
+                                <div class="small fw-semibold accent-yellow mb-3">How I Approach Work</div>
+                                <ul class="list-unstyled d-flex flex-column gap-2 mb-0 small text-muted-custom">
+                                    <li><span class="accent-sage fw-semibold me-2">01</span> Clarify goals, users, and
+                                        constraints first</li>
+                                    <li><span class="accent-sage fw-semibold me-2">02</span> Sketch layout structure and
+                                        key states early</li>
+                                    <li><span class="accent-sage fw-semibold me-2">03</span> Build clean, responsive
+                                        front-end components</li>
+                                    <li><span class="accent-sage fw-semibold me-2">04</span> Refine spacing, contrast,
+                                        and usability</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-2 mb-4">
+                    <div>
+                        <div class="section-label">Capabilities</div>
+                        <h2 class="section-heading">Skills &amp; Working Areas</h2>
+                    </div>
+                    <span class="small text-muted-custom">Click any row to inspect how I apply it</span>
+                </div>
+
+                <div class="row g-4">
+
+                    <div class="col-lg-4">
+                        <div class="ledger-column" data-col="frontend">
+                            <div class="ledger-header">
+                                <h3 class="h6 fw-bold mb-0">Front-End Web</h3>
+                                <span class="ledger-code">Track A · UI Code</span>
+                            </div>
+                            <ul class="ledger-list">
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Semantic HTML5 &amp; CSS3 — Clean page landmarks, custom properties, gradients, and responsive media queries.">
+                                    <span class="ledger-num">01</span>
+                                    <span class="ledger-skill">HTML5 &amp; CSS3</span>
+                                    <span class="ledger-note">Layout &amp; styling</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Bootstrap 5 — Rapid grid structuring, responsive breakpoints, modals, and accessible utility patterns.">
+                                    <span class="ledger-num">02</span>
+                                    <span class="ledger-skill">Bootstrap 5</span>
+                                    <span class="ledger-note">Grid &amp; components</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="JavaScript (ES6+) — DOM interactions, filtering, clipboard actions, and clean client-side state.">
+                                    <span class="ledger-num">03</span>
+                                    <span class="ledger-skill">JavaScript</span>
+                                    <span class="ledger-note">Interactive logic</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Responsive Design &amp; Typography — Readable line lengths, type hierarchy, and mobile-first spacing.">
+                                    <span class="ledger-num">04</span>
+                                    <span class="ledger-skill">Responsive &amp; Type</span>
+                                    <span class="ledger-note">Multi-screen fit</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="ledger-column" data-col="design">
+                            <div class="ledger-header">
+                                <h3 class="h6 fw-bold mb-0">Interface &amp; Flow</h3>
+                                <span class="ledger-code">Track B · UX Craft</span>
+                            </div>
+                            <ul class="ledger-list">
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Figma — Wireframing screens, organizing layout grids, and testing interactive user flows.">
+                                    <span class="ledger-num">01</span>
+                                    <span class="ledger-skill">Figma</span>
+                                    <span class="ledger-note">Wireframes &amp; UI</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="UI Hierarchy &amp; Spacing — Balancing visual weight, card rhythm, and clear calls to action.">
+                                    <span class="ledger-num">02</span>
+                                    <span class="ledger-skill">Visual Hierarchy</span>
+                                    <span class="ledger-note">Scan &amp; contrast</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="User Journey Mapping — Tracing step-by-step paths from entry point to task completion.">
+                                    <span class="ledger-num">03</span>
+                                    <span class="ledger-skill">User Journeys</span>
+                                    <span class="ledger-note">Task clarity</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Component Consistency — Reusing predictable patterns so users don't have to relearn controls.">
+                                    <span class="ledger-num">04</span>
+                                    <span class="ledger-skill">UI Consistency</span>
+                                    <span class="ledger-note">Predictable states</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4">
+                        <div class="ledger-column" data-col="systems">
+                            <div class="ledger-header">
+                                <h3 class="h6 fw-bold mb-0">Analysis &amp; Systems</h3>
+                                <span class="ledger-code">Track C · Structure</span>
+                            </div>
+                            <ul class="ledger-list">
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="SRS Documentation — Writing clear functional requirements, scope boundaries, and system behaviors.">
+                                    <span class="ledger-num">01</span>
+                                    <span class="ledger-skill">Requirements (SRS)</span>
+                                    <span class="ledger-note">Specs &amp; scope</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="ER &amp; Data Modeling — Structuring entities, attributes, and relationships before implementation.">
+                                    <span class="ledger-num">02</span>
+                                    <span class="ledger-skill">ER Diagrams</span>
+                                    <span class="ledger-note">Data structure</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Conditional Logic Flows — Mapping decision branches, validations, and exception paths.">
+                                    <span class="ledger-num">03</span>
+                                    <span class="ledger-skill">Logic Flowcharts</span>
+                                    <span class="ledger-note">Decision paths</span>
+                                </li>
+                                <li class="ledger-row" tabindex="0"
+                                    data-detail="Git &amp; Agile Basics — Version tracking, iterative task breakdown, and structured project delivery.">
+                                    <span class="ledger-num">04</span>
+                                    <span class="ledger-skill">Git &amp; Agile</span>
+                                    <span class="ledger-note">Iterative delivery</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="contact" class="pt-4 pb-5">
+            <div class="container">
+                <div class="contact-box">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-8">
+                            <div class="section-label">Contact</div>
+                            <h2 class="section-heading mb-2">Let’s build something useful</h2>
+                            <p class="text-muted-custom mb-0" style="max-width: 540px;">
+                                Have an internship opportunity, student collaboration, or project idea? Feel free
+                                to reach out by email.
+                            </p>
+                        </div>
+                        <div class="col-lg-4 text-lg-end">
+                            <a href="mailto:oshadi.fonseka@example.com" class="btn btn-yellow">
+                                oshadifonseka29@gmail.com
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
 
 </body>
